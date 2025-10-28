@@ -28,6 +28,7 @@ const AppDataSource = new DataSource({
     entities: [User, Role, Wishlist, OtpCode, CartItems, Wishlist, Categories, Cart, Addresses, Products, ProductImages, Inventory, ProductVariants, OrderItems, Orders],
     migrations: ["src/migrations/*.ts"],
     subscribers: [],
+    
 });
 
 export default AppDataSource;
